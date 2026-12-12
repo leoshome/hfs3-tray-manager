@@ -1,0 +1,15 @@
+# Compiled binaries & shortcuts
+*.exe
+*.pdb
+*.lnk
+
+# HFS runtime / sensitive config files
+config.yaml
+config.yaml.bak
+*.kv
+*.kv$
+*.log
+*.cer
+*.key
+logs/
+plugins/
